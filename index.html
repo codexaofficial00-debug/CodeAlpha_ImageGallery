@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Terra — A Nature Gallery</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,500;0,600;1,500&family=Manrope:wght@400;500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wordmark">TERRA <em>·</em> field journal <span class="roll-count frame-label" id="rollCount">00 frames</span></div>
+  <nav class="filters" id="filters" aria-label="Filter by category"></nav>
+</header>
+
+<section class="hero">
+  <div>
+    <span class="hero-eyebrow">Field Roll — Season 01</span>
+    <h1>Frames from <em>wild</em> places</h1>
+  </div>
+  <p>Ten stops through forest, mountain, desert, and coast. Click any frame to open it full-size, browse with the arrows, or jump straight to a print using the filmstrip below.</p>
+</section>
+
+<main class="gallery" id="gallery" aria-label="Nature photo gallery"></main>
+
+<footer class="site-footer">
+  <p>TERRA FIELD JOURNAL — SHOT ON LOCATION</p>
+  <p id="footYear"></p>
+</footer>
+
+<!-- Lightbox -->
+<div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-modal="true">
+  <div class="lightbox-top">
+    <span class="lightbox-counter frame-label" id="lightboxCounter">01 / 10</span>
+    <button class="lightbox-close" id="lightboxClose" aria-label="Close lightbox">✕</button>
+  </div>
+
+  <div class="lightbox-stage">
+    <button class="nav-btn prev" id="prevBtn" aria-label="Previous image">‹</button>
+    <img id="stageImg" src="" alt="">
+    <button class="nav-btn next" id="nextBtn" aria-label="Next image">›</button>
+  </div>
+
+  <div class="lightbox-caption">
+    <h3 id="captionTitle"></h3>
+    <span class="frame-label" id="captionCat"></span>
+  </div>
+
+  <div class="filmstrip" id="filmstrip" aria-label="Jump to image"></div>
+</div>
+
+<script src="script.js"></script>
+<script>document.getElementById('footYear').textContent = '© ' + new Date().getFullYear();</script>
+</body>
+</html>
